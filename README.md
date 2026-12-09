@@ -4,6 +4,8 @@
 
 An unofficial experimental unit mod for Zero-K, developed by F.R.U.I.T. Industries. A reinforced Cyclops built for frontline assaults, with a cannon-only Overdrive and a vulnerable rear armor arc. The stock Cyclops is not replaced. This project is separate from the [Zero-K macOS port](https://github.com/FruitaBus/ZeroK-MacOS) and Redoubt.
 
+[View the FuitaBus MacOS Build of Zero-K]([url](https://github.com/FruitaBus/ZeroK-MacOS/releases#release-202612.01.0))
+
 ## Current experimental build: v0.1.1
 
 | Stat | Mk II |
