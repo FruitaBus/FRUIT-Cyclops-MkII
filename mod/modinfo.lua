@@ -1,0 +1,1 @@
+return {name='F.R.U.I.T. Cyclops Mk II Experimental',shortname='FRUITCyclopsMKII',version='0.1.1',game='Zero-K',shortgame='ZK',modtype=1,description='Experimental reinforced Cyclops variant - cannon-only Overdrive',depend={'Zero-K v1.14.10.3'}}

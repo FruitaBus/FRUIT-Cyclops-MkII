@@ -1,0 +1,9 @@
+PASS donor isolation, stats, slow beam removal, Redoubt-style cannon effects, factory insertion
+PASS upper assembly hidden, native piece scaling, main muzzle routing, no auxiliary death debris
+PASS activation, immobilization, deferred orders, 45-frame brace, four shot gates, recoil, post-burst reload, cooldown, cancellation
+PASS rear-only damage, sides/front/air/status/environment unaffected
+PASS ground target gate and timeout
+PASS Alt+B target selection, modifier guard, bracing/cooldown bars, hidden GUI
+PASS all 5 runtime Lua files syntax (texluac)
+PASS optional builder Python syntax and synthetic S3O/DDS fixtures, alpha preservation, generated archive and Lua syntax (NOT real donor asset test)
+LIMIT: no native Recoil run or real donor binary generation in this environment; visual and gameplay confirmation pending.

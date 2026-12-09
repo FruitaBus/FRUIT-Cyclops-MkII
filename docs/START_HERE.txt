@@ -1,0 +1,9 @@
+F.R.U.I.T. Cyclops Mk II v0.1.1 — Cannon & Chassis Refinement
+
+1. Quit Zero-K. Remove the v0.1.0 Mk II SDZ from the active games directory (keep a backup).
+2. Copy fruit_cyclops_mkii_v011.sdz into the same games folder. Mac: ~/Library/Application Support/Zero-K/games/. Windows: use the same game data folder as your previous working mod.
+3. Select F.R.U.I.T. Cyclops Mk II Experimental 0.1.1 in skirmish's technical mod list. Dependency: Zero-K v1.14.10.3.
+4. In offline sandbox: /cheat, /give tankheavyassault, /give fruit_cyclops_mkii. Compare side-by-side. Alt+B selects Overdrive target; STOP cancels without refunding cooldown.
+5. The ready SDZ uses the original installed Cyclops model with Recoil UnitScript.Scale (supported in upstream 2026.07.04) and hides all upper gun pieces. On older engines missing Scale it still removes the gun but logs a warning and retains stock visual size.
+6. OPTIONAL permanent graphite mesh: from the extracted kit run python3 build_graphite_model.py (macOS) or py -3 build_graphite_model.py (Windows, if Python is installed). It fetches the exact hash-checked original upstream S3O and DXT5 color texture and builds fruit_cyclops_mkii_v011_graphite.sdz. Install THAT SDZ instead of the runtime SDZ; select version 0.1.1-graphite. This optional variant has not been generated from the real asset bytes in this build environment or tested in-game. No third-party Python packages required. See RELEASE_NOTES.md.
+7. Do not install both variants or the source ZIP into games. This is separate from Redoubt; stock Cyclops is unchanged.

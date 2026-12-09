@@ -1,0 +1,31 @@
+name: Mod validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install Lua
+        run: sudo apt-get update && sudo apt-get install -y lua5.1
+      - name: Lua syntax
+        run: find mod -name '*.lua' -print0 | xargs -0 -n1 luac5.1 -p
+      - name: Mock tests
+        run: lua5.1 tests/test_mock.lua mod
+      - name: Build and verify
+        run: |
+          python tools/build.py
+          python -m py_compile tools/build_graphite_model.py
+          cd dist
+          sha256sum -c *.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cyclops-mkii-runtime
+          path: dist/

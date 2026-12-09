@@ -1,0 +1,8 @@
+/release-assets/
+/dist/
+__pycache__/
+*.pyc
+*.sdz
+.DS_Store
+Thumbs.db
+luac.out
