@@ -1,3 +1,5 @@
+> **Legacy standalone mod — no longer actively maintained.** Future development is consolidated into F.R.U.I.T. Industries — Advanced Tanks. The consolidated repository is currently private and its updated release is not yet publicly available. Existing downloads below are historical and may not work with current Zero-K versions. Do not install this standalone mod alongside Advanced Tanks.
+
 # F.R.U.I.T. Cyclops Mk II
 
 **F.R.U.I.T. Industries - Advanced Armor Plated Cyclops**
